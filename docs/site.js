@@ -5,7 +5,7 @@ const views = {
   ],
   tree: [
     "Follow the branches around Eli and select a relative to change the focus.",
-    "Family tree centered on Eli Orchard, showing five generations",
+    "Family tree centered on Eli Orchard, showing six generations",
   ],
   photos: [
     "Search for a person or find photographs that still need names.",

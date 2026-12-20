@@ -12,7 +12,9 @@ docker compose ps
 
 Open [localhost](http://localhost:8741) on the same host. Set a unique password and pair an authenticator. Open the top-right avatar, select Security, add a passkey and store recovery codes outside the host. Test a new sign-in before importing anything.
 
-On return, choose **Sign in with a passkey** to open your browser prompt. To use your password and six-digit code instead, expand **Use password and authenticator**. The account avatar also lets you switch between Light and Dark or sign out.
+When a passkey has been registered, choose **Sign in with a passkey** or use the visible **Password & 2FA** form. The account avatar contains appearance, security and sign-out controls.
+
+In the tree, press `/` or select **Find a person**. Use **Escape** to dismiss search results. The generation selector sets how far the view extends above and below the selected person. **Fit tree** shows the entire selected branch. **Center** returns to the selected person at normal size.
 
 For remote access, read [the gateway guide](https://github.com/Boughmark/boughmark/blob/main/GATEWAY.md) first. Use one stable HTTPS hostname, a private network and console approval for the initial owner. A passkey is bound to the site where you enrolled it. Keep container ports private.
 
