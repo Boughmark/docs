@@ -1,0 +1,411 @@
+* {
+  box-sizing: border-box;
+}
+:root {
+  --ink: #143e33;
+  --paper: #fbf9f1;
+  --rust: #94502d;
+  --line: #d7dbcd;
+}
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font:
+    16px/1.6 system-ui,
+    sans-serif;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+button {
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  background: none;
+  border: 0;
+}
+:focus-visible {
+  outline: 3px solid #db863c;
+  outline-offset: 4px;
+}
+.wrap,
+nav {
+  width: min(1180px, 88%);
+  margin: auto;
+}
+header {
+  border-bottom: 1px solid var(--line);
+}
+nav,
+footer,
+.brand,
+.links,
+.actions,
+.tourtop,
+.switch,
+footer div,
+.terminal > div {
+  display: flex;
+  align-items: center;
+}
+nav,
+footer,
+.tourtop,
+.terminal > div {
+  justify-content: space-between;
+}
+nav {
+  height: 88px;
+  font-size: 15px;
+}
+.brand {
+  font:
+    600 29px Georgia,
+    serif;
+  letter-spacing: -1.3px;
+  gap: 11px;
+}
+.links,
+footer div {
+  gap: 34px;
+}
+.git,
+.primary,
+.switch {
+  border-radius: 40px;
+}
+.git {
+  padding: 9px 22px;
+  border: 1px solid #80968a;
+}
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  padding: 88px 0 100px;
+  gap: 4%;
+}
+.eyebrow {
+  font: bold 11px/1.5 system-ui;
+  letter-spacing: 1.75px;
+  text-transform: uppercase;
+  color: var(--rust);
+}
+.release span {
+  display: inline-block;
+  background: var(--rust);
+  width: 7px;
+  height: 7px;
+  border-radius: 100%;
+  margin-right: 6px;
+  vertical-align: 1px;
+}
+h1,
+h2,
+h3 {
+  font:
+    normal clamp(52px, 6.6vw, 93px)/1 Georgia,
+    serif;
+  letter-spacing: -0.055em;
+  margin: 28px 0;
+}
+em {
+  color: #387158;
+}
+p {
+  margin: 0;
+  color: #435c52;
+  max-width: 48ch;
+}
+.intro p {
+  font-size: clamp(17px, 1.45vw, 20px);
+  max-width: 42ch;
+}
+.actions {
+  margin-top: 37px;
+  gap: 28px;
+  font-size: 15px;
+  font-weight: 600;
+}
+.primary {
+  padding: 14px 23px;
+  color: #fff;
+  background: var(--ink);
+}
+.primary span {
+  padding-left: 12px;
+}
+.primary:hover {
+  background: #276049;
+  text-decoration: none;
+}
+.album {
+  position: relative;
+  aspect-ratio: 1.08;
+  margin: 0;
+  isolation: isolate;
+}
+.halo {
+  position: absolute;
+  inset: 2% 5%;
+  border-radius: 49% 49% 4% 4%;
+  background: #e8e9d9;
+}
+.print {
+  position: absolute;
+  padding: 2.1% 2.1% 1.4%;
+  background: #fffdf6;
+  box-shadow:
+    0 12px 24px #33240c22,
+    0 1px 5px #33240c24;
+  border-radius: 2px;
+}
+.print div {
+  background: url(album.png) no-repeat;
+  background-size: 202% 202%;
+  aspect-ratio: 1;
+}
+.print i {
+  display: block;
+  text-align: center;
+  padding: 4% 0 2%;
+  font: italic clamp(13px, 1.48vw, 23px) Georgia;
+  color: #624a37;
+}
+.wedding {
+  width: 63%;
+  left: 6%;
+  top: 13%;
+  transform: rotate(-8deg);
+}
+.postcard {
+  width: 44%;
+  right: 5%;
+  top: 3%;
+  transform: rotate(11deg);
+}
+.postcard div {
+  background-position: right top;
+}
+.picnic {
+  width: 39%;
+  right: 3%;
+  bottom: 3%;
+  transform: rotate(8deg);
+}
+.picnic div {
+  background-position: 100% 100%;
+}
+.twig {
+  width: 29%;
+  position: absolute;
+  left: 1%;
+  bottom: -4%;
+  fill: none;
+  stroke: #45694f;
+  stroke-width: 2.5;
+  transform: rotate(-68deg);
+  filter: drop-shadow(0 3px 3px #24180026);
+}
+.leaf {
+  fill: #4d7257;
+}
+.tour {
+  background: #e6ecdf;
+  padding: 82px 0 64px;
+}
+h2 {
+  font-size: clamp(42px, 4.7vw, 68px);
+  margin: 14px 0 0;
+}
+.tourtop {
+  align-items: flex-end;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+.switch {
+  background: #fafbf4;
+  padding: 5px;
+}
+.switch button {
+  border-radius: 22px;
+  padding: 10px 19px;
+  font-size: 14px;
+  font-weight: 500;
+  white-space: nowrap;
+}
+.switch [aria-pressed="true"] {
+  background: var(--ink);
+  color: white;
+}
+.caption {
+  margin: 20px 0 30px;
+  max-width: 70ch;
+  font-size: 18px;
+}
+#screen {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 14px;
+  box-shadow: 0 14px 48px #132f2417;
+}
+.credit {
+  text-align: center;
+  margin: 24px auto 0;
+  font-size: 13px;
+  max-width: none;
+}
+.features,
+.install .wrap {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 5%;
+  padding: 98px 0;
+}
+h3 {
+  font-size: clamp(29px, 2.4vw, 36px);
+  margin: 20px 0 15px;
+  letter-spacing: -0.035em;
+}
+.install {
+  background: var(--ink);
+  color: var(--paper);
+}
+.install .wrap {
+  grid-template-columns: 40% 55%;
+  align-items: center;
+}
+.install p {
+  color: #dce7dc;
+  margin: 24px 0;
+}
+.install .eyebrow,
+.install a {
+  color: #f3c283;
+}
+.terminal {
+  min-width: 0;
+  background: #0b3027;
+  padding: 24px;
+  border: 1px solid #547267;
+  border-radius: 16px;
+}
+.terminal > div {
+  font-size: 14px;
+  border-bottom: 1px solid #547267;
+  padding-bottom: 16px;
+}
+#copy {
+  color: #ffd69d;
+}
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  line-height: 2;
+  font-size: 14px;
+}
+footer {
+  padding: 40px 0;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-size: 14px;
+}
+footer div {
+  flex-wrap: wrap;
+  gap: 20px;
+}
+@media (max-width: 900px) {
+  .hero,
+  .features,
+  .install .wrap {
+    grid-template-columns: 1fr;
+    gap: 38px;
+    padding: 55px 0;
+  }
+  .album {
+    width: min(100%, 520px);
+    margin: auto;
+  }
+  .intro {
+    margin: auto;
+    text-align: center;
+  }
+  .intro p {
+    margin: auto;
+  }
+  .actions {
+    justify-content: center;
+  }
+  .links {
+    gap: 18px;
+  }
+  h1 {
+    font-size: clamp(48px, 10vw, 76px);
+  }
+  .features p,
+  .install p {
+    max-width: 62ch;
+  }
+  .tour {
+    padding: 55px 0;
+  }
+}
+@media (max-width: 620px) {
+  .wrap,
+  nav {
+    width: 90%;
+  }
+  .links {
+    display: none;
+  }
+  .brand {
+    font-size: 24px;
+    gap: 8px;
+  }
+  .git {
+    padding: 7px 15px;
+  }
+  nav {
+    height: 72px;
+  }
+  .switch {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .switch button {
+    font-size: 12px;
+    padding: 8px 7px;
+  }
+  .actions {
+    gap: 15px;
+    font-size: 13px;
+  }
+  .primary {
+    padding: 13px 15px;
+  }
+  .primary span {
+    padding-left: 5px;
+  }
+  .caption {
+    font-size: 16px;
+  }
+  .terminal {
+    padding: 16px;
+  }
+  pre {
+    font-size: 12px;
+  }
+  .eyebrow {
+    font-size: 10px;
+  }
+  .print i {
+    font-size: 13px;
+  }
+}

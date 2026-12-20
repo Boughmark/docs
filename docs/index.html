@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Boughmark · Your family archive, at home</title>
+    <meta
+      name="description"
+      content="Self-host your family tree, photographs and research. Explore Boughmark, an open-source genealogy app with GEDCOM exchange and Gramps Desktop integration."
+    />
+    <meta
+      property="og:image"
+      content="https://boughmark.github.io/docs/archive.jpg"
+    />
+    <link rel="icon" type="image/svg+xml" href="mark.svg" />
+    <link rel="stylesheet" href="site.css" />
+    <script src="site.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <nav>
+        <a class="brand" href="./"
+          ><img src="mark.svg" width="40" height="40" alt="" />Boughmark</a
+        >
+        <div class="links">
+          <a href="#tour">Tour</a><a href="#install">Install</a
+          ><a href="https://github.com/Boughmark/docs">Field guide</a>
+        </div>
+        <a class="git" href="https://github.com/Boughmark/boughmark"
+          >GitHub ↗</a
+        >
+      </nav>
+    </header>
+    <main>
+      <section class="hero wrap">
+        <div class="intro">
+          <a
+            class="eyebrow release"
+            href="https://github.com/Boughmark/boughmark/releases/tag/v0.1.0-alpha"
+            ><span></span> v0.1.0-alpha &nbsp; / &nbsp; Release notes ↗</a
+          >
+          <h1>Family history,<br /><em>kept at home.</em></h1>
+          <p>
+            Trace a branch, put names to a photograph and find the record behind
+            a date. Keep it all together on a server you control.
+          </p>
+          <div class="actions">
+            <a class="primary" href="#install">Get Boughmark <span>↓</span></a
+            ><a class="text" href="#tour">Explore the app →</a>
+          </div>
+        </div>
+        <figure
+          class="album"
+          aria-label="Illustrations from the imaginary Orchard family album"
+        >
+          <div class="halo"></div>
+          <div class="print postcard">
+            <div></div>
+            <i>Orchard Bay</i>
+          </div>
+          <div class="print wedding">
+            <div></div>
+            <i>Zoë &amp; Arthur</i>
+          </div>
+          <div class="print picnic">
+            <div></div>
+            <i>By the lake</i>
+          </div>
+          <svg class="twig" viewBox="0 0 170 210" aria-hidden="true">
+            <path
+              d="M12 205 Q92 135 137 11M52 165Q91 130 158 130M97 97Q93 61 74 35M32 185Q30 146 12 116M112 73Q139 65 163 39"
+            />
+            <path
+              class="leaf"
+              d="M135 18Q118 37 127 43Q145 33 135 18M75 36Q68 73 95 78Q95 53 75 36M159 130Q135 112 112 136Q134 145 159 130M11 115Q2 149 29 163Q32 132 11 115M164 39Q127 40 127 66Q149 66 164 39M41 181Q91 153 103 181Q65 192 41 181M61 157Q38 137 55 102Q78 127 61 157"
+            />
+          </svg>
+        </figure>
+      </section>
+      <section class="tour" id="tour">
+        <div class="wrap">
+          <div class="tourtop">
+            <div>
+              <div class="eyebrow">Inside Boughmark</div>
+              <h2>Meet the Orchards.</h2>
+            </div>
+            <div class="switch" aria-label="Select a screenshot">
+              <button data-view="archive" aria-pressed="true">Home</button
+              ><button data-view="tree" aria-pressed="false">Family tree</button
+              ><button data-view="photos" aria-pressed="false">Photos</button
+              ><button data-view="research" aria-pressed="false">
+                Research
+              </button>
+            </div>
+          </div>
+          <p class="caption" aria-live="polite">
+            Start with a photograph, then open a profile to see who was there.
+          </p>
+          <a id="full" href="archive.jpg" title="Open full-size screenshot"
+            ><img
+              id="screen"
+              src="archive.jpg"
+              width="1380"
+              height="940"
+              alt="The fictional Orchard family archive and wedding photograph"
+          /></a>
+          <p class="credit">
+            Fictional family · Generated photographs · Select the image for full
+            size
+          </p>
+        </div>
+      </section>
+      <section class="wrap features">
+        <article>
+          <div class="eyebrow">01 &nbsp; / &nbsp; Bring your tree</div>
+          <h3>Start with GEDCOM.</h3>
+          <p>
+            Import a file or a bundle with photos. Check possible duplicates and
+            missing files before saving.
+          </p>
+        </article>
+        <article>
+          <div class="eyebrow">02 &nbsp; / &nbsp; Invite family</div>
+          <h3>Choose what to share.</h3>
+          <p>
+            Give relatives individual accounts. Viewers see a shared selection
+            of people and photographs that you choose.
+          </p>
+        </article>
+        <article>
+          <div class="eyebrow">03 &nbsp; / &nbsp; Keep the evidence</div>
+          <h3>Follow the citation.</h3>
+          <p>
+            Read notes and earlier edits. Manually sync supported research
+            fields with a matching Gramps Desktop tree.
+          </p>
+        </article>
+      </section>
+      <section class="install" id="install">
+        <div class="wrap">
+          <div>
+            <div class="eyebrow">
+              Docker Compose &nbsp; / &nbsp; Source preview
+            </div>
+            <h2>Try it locally.</h2>
+            <p>
+              Use a trusted computer and a disposable tree. Open
+              <strong>localhost:8741</strong> after startup and enroll the
+              owner. Keep your original archive and verify a recovery copy
+              before importing family data.
+            </p>
+            <a
+              href="https://github.com/Boughmark/docs/blob/main/installation.md"
+              >Read the setup guide ↗</a
+            >
+          </div>
+          <div class="terminal">
+            <div>
+              <span>Terminal</span><button id="copy">Copy commands</button>
+            </div>
+            <pre><code>git clone --branch v0.1.0-alpha https://github.com/Boughmark/boughmark.git
+cd boughmark
+docker compose up -d --build --wait</code></pre>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap">
+      <a class="brand" href="./"
+        ><img src="mark.svg" width="33" height="33" alt="" />Boughmark</a
+      >
+      <div>
+        <a href="https://github.com/Boughmark/boughmark/blob/main/LICENSE"
+          >AGPL-3.0</a
+        ><a href="https://github.com/Boughmark/research">Research</a
+        ><a
+          href="https://github.com/Boughmark/boughmark/blob/main/CONTRIBUTING.md"
+          >Contribute</a
+        ><a href="https://github.com/Boughmark/boughmark/security/policy"
+          >Security</a
+        >
+      </div>
+    </footer>
+  </body>
+</html>

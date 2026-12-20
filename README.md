@@ -1,5 +1,7 @@
 # Boughmark field guide
 
+[Visit the project website](https://boughmark.github.io/docs/) for a tour using fictional records.
+
 Start with a disposable tree and learn how to recover it before importing family history.
 
 1. [Run the preview and enroll the owner](installation.md)
