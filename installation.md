@@ -10,7 +10,9 @@ docker compose up -d --build --wait
 docker compose ps
 ```
 
-Open [localhost](http://localhost:8741) on the same host. Set a unique password and pair an authenticator. Add a passkey in Security and store recovery codes outside the host. Test a new sign-in before importing anything.
+Open [localhost](http://localhost:8741) on the same host. Set a unique password and pair an authenticator. Open the top-right avatar, select Security, add a passkey and store recovery codes outside the host. Test a new sign-in before importing anything.
+
+On return, choose **Sign in with a passkey** to open your browser prompt. To use your password and six-digit code instead, expand **Use password and authenticator**. The account avatar also lets you switch between Light and Dark or sign out.
 
 For remote access, read [the gateway guide](https://github.com/Boughmark/boughmark/blob/main/GATEWAY.md) first. Use one stable HTTPS hostname, a private network and console approval for the initial owner. A passkey is bound to the site where you enrolled it. Keep container ports private.
 
