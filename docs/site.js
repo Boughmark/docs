@@ -1,7 +1,7 @@
 const views = {
   archive: [
     "Start with a photograph, then open a profile to see who was there.",
-    "Orchard family home with a wedding portrait and a directory of relatives",
+    "Orchard family overview with a wedding portrait and a directory of relatives",
   ],
   tree: [
     "Follow the branches around Eli and select a relative to change the focus.",
