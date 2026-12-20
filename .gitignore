@@ -1,0 +1,15 @@
+
+# Keep real archives, local configuration and recovery material out of Git.
+.env*
+*.gramps
+*.gpkg
+*.gedcom
+*.gdz
+*.sqlite*
+*.db*
+*.zip
+*.tgz
+*.pem
+*.key
+.DS_Store
+*.ged
