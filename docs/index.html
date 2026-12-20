@@ -156,9 +156,9 @@
           </div>
           <div class="terminal">
             <div>
-              <span>Terminal</span><button id="copy">Copy commands</button>
+              <span>Linux / macOS</span><button id="copy">Copy commands</button>
             </div>
-            <pre><code>git clone --branch v0.1.0-alpha https://github.com/Boughmark/boughmark.git
+            <pre><code>(umask 022 &amp;&amp; git clone --branch v0.1.0-alpha https://github.com/Boughmark/boughmark.git)
 cd boughmark
 docker compose up -d --build --wait</code></pre>
           </div>
